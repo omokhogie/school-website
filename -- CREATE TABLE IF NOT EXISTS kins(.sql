@@ -1,0 +1,61 @@
+-- CREATE TABLE IF NOT EXISTS kins(
+--     mat_no TEXT PRIMARY KEY,
+--     kfullname TEXT NOT NULL,
+--     kadd TEXT NOT NULL,
+--     kemail VARCHAR(100) UNIQUE NOT NULL,
+--     kphone VARCHAR(15) UNIQUE NOT NULL,
+--     krela TEXT NOT NULL,
+--     kstate TEXT NOT NULL,
+--     profile BYTEA NOT NULL
+-- )
+-- CREATE TABLE IF NOT EXISTS school(
+--     mat_no TEXT PRIMARY KEY,
+--     school1 BYTEA NOT NULL,
+--     school2 BYTEA NOT NULL,
+--     school3 BYTEA NOT NULL,
+--     school4 BYTEA NOT NULL,
+--     school5 BYTEA NULL
+-- )
+-- CREATE TABLE IF NOT EXISTS result(
+--      mat_no TEXT PRIMARY KEY,
+--     result1 BYTEA NOT NULL,
+--     resultt2 BYTEA NOT NULL,
+--     result3 BYTEA NOT NULL,
+--     result4 BYTEA NOT NULL,
+--     result5 BYTEA NULL
+-- )
+-- CREATE TABLE IF NOT EXISTS course(
+--     mat_no TEXT PRIMARY KEY,
+--     course1 BYTEA NOT NULL,
+--     courset2 BYTEA NOT NULL,
+--     course3 BYTEA NOT NULL,
+--     course4 BYTEA NOT NULL,
+--     course5 BYTEA NULL
+-- )
+-- CREATE TABLE IF NOT EXISTS dues(
+--     mat_no TEXT PRIMARY KEY,
+--     faculty1 BYTEA NOT NULL,
+--     facultyt2 BYTEA NOT NULL,
+--     faculty3 BYTEA NOT NULL,
+--     faculty4 BYTEA NOT NULL,
+--     faculty5 BYTEA NOT NULL,
+--     department1 BYTEA NOT NULL,
+--     department2 BYTEA NOT NULL,
+--     department3 BYTEA NOT NULL,
+--     department4 BYTEA NOT NULL,
+--     department5 BYTEA NOT NULL
+-- )
+-- CREATE TABLE IF NOT EXISTS team(
+--     mat_no TEXT PRIMARY KEY,
+--     card1 BYTEA NOT NULL,
+--     cardt2 BYTEA NOT NULL,
+--     card3 BYTEA NOT NULL,
+--     card4 BYTEA NOT NULL,
+--     card5 BYTEA NOT NULL,
+--     recepit BYTEA NOT NULL
+-- )
+-- CREATE TABLE IF NOT EXISTS status(
+--     mat_no TEXT PRIMARY KEY,
+--     status TEXT NOT NULL
+    
+-- )

@@ -1,0 +1,280 @@
+@media only screen and (max-width: 767px) {
+    .container {
+        width: 100%;
+        height: fit-content;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        background-color: #2e353b;
+    }
+    /* header */
+    .header {
+        width: 100%;
+        height: 50px;
+        background-color: rgb(8, 16, 22);
+        display: flex;
+        position: sticky;
+        top: 0px;
+        z-index: 999;
+    }
+    .name {
+        width: 80%;
+        height: 100%;
+        color: white;
+        display: flex;
+        justify-content: start;
+        align-items: center;
+    }
+    #name {
+        margin-left: 20px;
+        font-size: 19px;
+        text-transform: uppercase;
+        word-wrap: break-word;
+        word-break: break-all;
+    }
+    .log {
+        width: 20%;
+        height: 100%;
+        display: flex;
+        justify-content: end;
+        align-items: center;
+    }
+    .but {
+        width: 70px;
+        height: 30px;
+        background-color: #9e81d1;
+        border-radius: 20px;
+        margin-right: 20px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .a1 {
+        color: white;
+        text-decoration: none;
+        text-transform: capitalize;
+        font-size: 15px;
+    }
+    /* header */
+    /* status */
+    .status {
+        width: 100%;
+        height: 100px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: #2e353b;
+        position: sticky;
+        top: 50px;
+        z-index: 999;
+    }
+    .path {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        align-items: end;
+        justify-content: center;
+    }
+    .viewsta {
+        width: 10%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+    .circle1 {
+        width: 20px;
+        height: 20px;
+        border: 1px solid white;
+        border-radius: 50%;
+    }
+    .line1 {
+        width: 80px;
+        height: 5px;
+        border-radius: 20px;
+        border: 1px solid white;
+        margin-bottom: 22px;
+    }
+    /* status */
+    /* logo and profile  */
+    .lopro {
+        width: 100%;
+        height: 600px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .logo {
+        width: 100%;
+        height: 40%;
+        display: none;
+        justify-content: center;
+        align-items: center;
+    }
+    #logo {
+        width: 200px;
+        height: 200px;
+    }
+    .textprofile {
+        width: 60%;
+        height: 100%;
+        display: none;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .profile {
+        width: 20%;
+        height: 100%;
+        display: none;
+        flex-direction: column;
+        justify-content: center;
+        align-items: start;
+    }
+    /* for mobile view only  */
+    .grap {
+        width: 100%;
+        height: 60%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .mtextprofile {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    #h1 {
+        font-size: 30px;
+        text-transform: capitalize;
+        margin: 0px;
+    }
+    #h6 {
+        font-size: 17px;
+        margin: 0px;
+    }
+    #h2 {
+        font-size: 20px;
+        margin: 0px;
+    }
+    .mprofile {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .square {
+        width: 140px;
+        height: 140px;
+    }
+    #profile {
+        width: 100%;
+        height: 100%;
+    }
+    /* for mobile view only  */
+    /* logo and profile  */
+    /* main */
+    .main {
+        width: 100%;
+        height: fit-content;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .form {
+        width: 90%;
+        height: fit-content;
+    }
+    .flex {
+        width: 100%;
+        height: fit-content;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        justify-content: center;
+        margin-top: 5px;
+    }
+    .column {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        margin-top: 5px;
+    }
+    .half {
+        width: 95%;
+        height: 50px;
+    }
+    .full {
+        width: 95%;
+        height: 50px;
+    }
+    .submit {
+        width: 100px;
+        height: 40px;
+        font-size: 20px;
+    }
+    /* main */
+    /* document */
+    .h1 {
+        text-transform: capitalize;
+        margin: 0px;
+    }
+    /* document */
+    /* signature */
+    .stu {
+        margin: 0px;
+        text-transform: capitalize;
+    }
+    .sline {
+        width: 170px;
+        height: 20px;
+        border-bottom: 1px dotted black;
+        margin-bottom: 5px;
+    }
+    .signature {
+        width: 100px;
+        height: 60px;
+        margin-top: 5px;
+    }
+    .msignature {
+        width: 40px;
+        height: 60px;
+        margin-top: 5px;
+        border: 1px solid black;
+        margin: 0px;
+    }
+    /* signature */
+    /* office clearance */
+    .table {
+        width: 100%;
+        height: fit-content;
+    }
+    .tr {
+        width: 95%;
+        height: 200px;
+    }
+    .th {
+        width: 20%;
+        height: 100%;
+        border: 1px solid black;
+        text-transform: capitalize;
+        word-wrap: break-word;
+    }
+    /* office clearance */
+    /* footer */
+    .footer {
+        width: 100%;
+        height: 300px;
+        background-color: rgb(47, 41, 93);
+    }
+}
